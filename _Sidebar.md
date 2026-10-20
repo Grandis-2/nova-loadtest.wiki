@@ -8,6 +8,7 @@
   - [load](시나리오-load)
   - [spike](시나리오-spike)
   - [rush](시나리오-rush)
+  - [queue](시나리오-queue)
   - [stress](시나리오-stress)
   - [soak](시나리오-soak)
   - [시나리오와 가설](시나리오와-가설)
