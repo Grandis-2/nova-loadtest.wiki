@@ -136,6 +136,8 @@ xychart-beta
 
 ## 입력을 바꾸면
 
+Actions의 `loadtest rush`(`loadtest-rush.yml`)으로 실행한다. 이 시나리오가 쓰는 입력만 보인다([runbook](https://github.com/Grandis-2/nova-loadtest/blob/main/docs/runbook.md#입력)).
+
 `peak_rps`는 몰림의 초당 진입 수, `duration`은 관찰 시간이다. `open_at`은 필수이고 지금부터 1시간 안이어야 한다.
 
 | 입력 | 성격 | 계획 |
@@ -146,7 +148,7 @@ xychart-beta
 | `peak_rps=970` 이상 | | VU가 상한 15,000을 넘어 멈춘다 |
 | `duration=20m` | 알림이 크게 늦을 때 끝까지 본다(대기 상한은 그대로 8분) | 9대, 약 23분 |
 | `duration=8m` 이하 | | 대기 상한보다 짧아 멈춘다 |
-| `prep_product_id`, `flows` | | 쓰지 않는 입력이라 거절한다 |
+| `prep_product_id`, `flows`, `ramp_up` | | 입력 화면에 없다. 명령줄로 넣어도 계획이 거절한다 |
 
 ## 판정
 

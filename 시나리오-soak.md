@@ -70,6 +70,8 @@ gantt
 
 ## 입력을 바꾸면
 
+Actions의 `loadtest soak`(`loadtest-soak.yml`)으로 실행한다. 이 시나리오가 쓰는 입력만 보인다([runbook](https://github.com/Grandis-2/nova-loadtest/blob/main/docs/runbook.md#입력)).
+
 | 입력 | 성격 | 계획 |
 |---|---|---|
 | 기본(평시, 4시간) | 오래 새는 것 찾기 | 회원 87,440명 |

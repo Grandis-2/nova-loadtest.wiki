@@ -61,6 +61,8 @@ gantt
 
 ## 입력을 바꾸면
 
+Actions의 `loadtest load`(`loadtest-load.yml`)으로 실행한다. 이 시나리오가 쓰는 입력만 보인다([runbook](https://github.com/Grandis-2/nova-loadtest/blob/main/docs/runbook.md#입력)).
+
 `peak_rps`, `duration`, `ramp_up`을 바꿀 수 있다. 바꾸는 값에 따라 시험의 성격도 달라진다.
 
 | 입력 | 성격 | 계획 |

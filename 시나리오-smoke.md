@@ -87,6 +87,8 @@ gantt
 
 ## 입력을 바꾸면
 
+Actions의 `loadtest smoke`(`loadtest-smoke.yml`)으로 실행한다. 이 시나리오가 쓰는 입력만 보인다([runbook](https://github.com/Grandis-2/nova-loadtest/blob/main/docs/runbook.md#입력)).
+
 smoke는 WAF 예외 없이 돈다. 첫 smoke는 WAF 예외(I-5)를 적용하기 전에 돌기 때문이다. 그래서 크기와 시간은 시나리오 상한(초당 20흐름, 10분)보다 **WAF 계산이 먼저 막는다**.
 
 | 입력 | 태스크당 5분 요청 | 결과 |

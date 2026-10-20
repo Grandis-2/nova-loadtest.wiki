@@ -94,7 +94,7 @@ gantt
 `open_at`을 비우면 진입 상품이 이미 열려 있다고 본다. 시작 시각은 지금 + 시작 지연이고, 준비 구간과 등록 대기가 끝나는 대로 몰림이 시작된다. 진입 상품이 열려 있으므로 준비도 같은 상품에서 할 수 있다(`prep_product_id`를 비우거나 `product_id`와 같게 둔다). 준비 회원(풀 B, C)과 몰림 회원(풀 A)은 겹치지 않는다. 계획 값은 기본 spike와 같다.
 
 ```sh
-gh workflow run loadtest.yml -f scenario=spike -f product_id=<열린 시험 상품>
+gh workflow run loadtest-spike.yml -f product_id=<열린 시험 상품>
 ```
 
 ### 줄 길이(계산)
@@ -128,6 +128,8 @@ xychart-beta
 | 예상 시간 | 15분 28초 |
 
 ## 입력을 바꾸면
+
+Actions의 `loadtest spike`(`loadtest-spike.yml`)으로 실행한다. 이 시나리오가 쓰는 입력만 보인다([runbook](https://github.com/Grandis-2/nova-loadtest/blob/main/docs/runbook.md#입력)).
 
 `peak_rps`는 몰림의 초당 진입 수, `duration`은 관찰 시간이다. `open_at`은 지금부터 1시간 안이어야 한다.
 

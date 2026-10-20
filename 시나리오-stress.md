@@ -72,7 +72,9 @@ gantt
 
 ## 입력을 바꾸면
 
-`peak_rps`는 마지막 단계의 흐름 합계다. 단계 비율(1 : 2 : 4 : 6 : 8)은 그대로 두고 전체를 늘이거나 줄인다. 단계 시간과 단계 배수는 `scenarios.yml`에 있고 입력으로 바꿀 수 없다(`duration`은 거절한다).
+Actions의 `loadtest stress`(`loadtest-stress.yml`)으로 실행한다. 이 시나리오가 쓰는 입력만 보인다([runbook](https://github.com/Grandis-2/nova-loadtest/blob/main/docs/runbook.md#입력)).
+
+`peak_rps`는 마지막 단계의 흐름 합계다. 단계 비율(1 : 2 : 4 : 6 : 8)은 그대로 두고 전체를 늘이거나 줄인다. 단계 시간과 단계 배수는 `scenarios.yml`에 있고 입력으로 바꿀 수 없다(`duration`, `ramp_up`은 입력 화면에 없다).
 
 | 입력 | 단계(평시 대비) | 계획 |
 |---|---|---|
