@@ -7,6 +7,7 @@
   - [smoke](시나리오-smoke)
   - [load](시나리오-load)
   - [spike](시나리오-spike)
+  - [rush](시나리오-rush)
   - [stress](시나리오-stress)
   - [soak](시나리오-soak)
   - [시나리오와 가설](시나리오와-가설)
